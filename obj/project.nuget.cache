@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "nrBRhcOcXsY=",
+  "success": true,
+  "projectFilePath": "/Users/jjx019/.gemini/antigravity/scratch/McpServer/McpServer.csproj",
+  "expectedPackageFiles": [
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/microsoft.extensions.ai.abstractions/10.5.2/microsoft.extensions.ai.abstractions.10.5.2.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/microsoft.extensions.dependencymodel/10.0.0/microsoft.extensions.dependencymodel.10.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/modelcontextprotocol/1.3.0/modelcontextprotocol.1.3.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/modelcontextprotocol.aspnetcore/1.3.0/modelcontextprotocol.aspnetcore.1.3.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/modelcontextprotocol.core/1.3.0/modelcontextprotocol.core.1.3.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog/4.3.0/serilog.4.3.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.aspnetcore/10.0.0/serilog.aspnetcore.10.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.extensions.hosting/10.0.0/serilog.extensions.hosting.10.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.extensions.logging/10.0.0/serilog.extensions.logging.10.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.formatting.compact/3.0.0/serilog.formatting.compact.3.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.settings.configuration/10.0.0/serilog.settings.configuration.10.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.sinks.console/6.1.1/serilog.sinks.console.6.1.1.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.sinks.debug/3.0.0/serilog.sinks.debug.3.0.0.nupkg.sha512",
+    "/Users/jjx019/.gemini/antigravity/scratch/dotnethome/nuget/serilog.sinks.file/7.0.0/serilog.sinks.file.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
